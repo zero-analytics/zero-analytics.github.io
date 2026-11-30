@@ -12,10 +12,10 @@
 :root{
   --bg:#EDF0F4; --panel:#FFFFFF; --panel2:#F6F8FA; --ink:#141C28; --ink2:#465264; --muted:#7D8898;
   --line:#E1E5EB; --line2:#C9D0DA; --track:#E7EBF0;
-  --brand:#E30613; --brand-soft:#FDECEC;
-  --e2:#E9A23B; --e3:#8A95A5; --e4:#EE8C92; --e5:#E30613; --e1:#B9C3CF;
+  --brand:#06E381; --brand-soft:#ECFDF6;
+  --e2:#E9A23B; --e3:#8A95A5; --e4:#8CEEC2; --e5:#06E381; --e1:#B9C3CF;
   --done:#26344B; --land:#E9EDF1; --land2:#DCE2E9; --edge:#FFFFFF;
-  --h1:#FCE3E4; --h2:#F7A8AC; --h3:#F0646C; --h4:#E30613; --h5:#A3000B;
+  --h1:#E3FCF1; --h2:#A8F7D4; --h3:#64F0B2; --h4:#06E381; --h5:#00A35A;
   --shadow:0 1px 2px rgba(20,28,40,.05),0 6px 18px rgba(20,28,40,.06);
   --display:"Outfit","Segoe UI",system-ui,sans-serif; --body:"Figtree","Segoe UI",system-ui,sans-serif;
   color-scheme:light;
@@ -24,20 +24,20 @@
   :root:not([data-theme="light"]){
     color-scheme:dark;
     --bg:#0D131B; --panel:#151D28; --panel2:#1B2431; --ink:#EAF0F7; --ink2:#AAB5C4; --muted:#7A879A;
-    --line:#243042; --line2:#34425A; --track:#243042; --brand:#FF3B46; --brand-soft:#3A1519;
-    --e2:#F2B354; --e3:#7C899C; --e4:#C25A63; --e5:#FF3B46; --e1:#4B586C;
+    --line:#243042; --line2:#34425A; --track:#243042; --brand:#3BFFA8; --brand-soft:#153A29;
+    --e2:#F2B354; --e3:#7C899C; --e4:#5AC293; --e5:#3BFFA8; --e1:#4B586C;
     --done:#C9D4E2; --land:#1C2533; --land2:#263244; --edge:#0D131B;
-    --h1:#3A1B20; --h2:#6E2129; --h3:#A92833; --h4:#E8303B; --h5:#FF7078;
+    --h1:#1B3A2B; --h2:#216E4B; --h3:#28A96F; --h4:#30E896; --h5:#70FFC0;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
   --bg:#0D131B; --panel:#151D28; --panel2:#1B2431; --ink:#EAF0F7; --ink2:#AAB5C4; --muted:#7A879A;
-  --line:#243042; --line2:#34425A; --track:#243042; --brand:#FF3B46; --brand-soft:#3A1519;
-  --e2:#F2B354; --e3:#7C899C; --e4:#C25A63; --e5:#FF3B46; --e1:#4B586C;
+  --line:#243042; --line2:#34425A; --track:#243042; --brand:#3BFFA8; --brand-soft:#153A29;
+  --e2:#F2B354; --e3:#7C899C; --e4:#5AC293; --e5:#3BFFA8; --e1:#4B586C;
   --done:#C9D4E2; --land:#1C2533; --land2:#263244; --edge:#0D131B;
-  --h1:#3A1B20; --h2:#6E2129; --h3:#A92833; --h4:#E8303B; --h5:#FF7078;
+  --h1:#1B3A2B; --h2:#216E4B; --h3:#28A96F; --h4:#30E896; --h5:#70FFC0;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
 }
 html,body{height:100%;margin:0}
@@ -197,7 +197,7 @@ button,select,input{font:inherit;color:inherit}
 
 .tbar{display:flex;gap:10px;margin-top:12px;align-items:center;flex-wrap:wrap}
 .tbar input{flex:1;min-width:180px;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:9px 12px}
-.wa{display:inline-flex;align-items:center;gap:8px;background:#1FAF55;color:#fff;text-decoration:none;font-weight:700;font-size:12.5px;border-radius:10px;padding:9px 14px;white-space:nowrap}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#1F75AF;color:#fff;text-decoration:none;font-weight:700;font-size:12.5px;border-radius:10px;padding:9px 14px;white-space:nowrap}
 .wa svg{flex:none}
 .thd{display:grid;grid-template-columns:1fr 110px 132px 120px 140px;gap:12px;padding:10px 14px;margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:12px 12px 0 0;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
 .tw{flex:1;min-height:0;overflow:auto;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px}
@@ -255,7 +255,7 @@ body.fluid .tw{flex:none;max-height:640px;border-top:1px solid var(--line);borde
       <button role="tab" id="tab1" aria-selected="true" data-p="p1">Resumen</button>
       <button role="tab" id="tab2" aria-selected="false" data-p="p2">Territorio y PDV</button>
     </div>
-    <div class="by">Diseñado por<b>ZeRo Analytics</b>by Valderrama</div>
+    <div class="by">Diseñado por<b>ZeRo Analytics</b>by Alexis Valderrama</div>
   </header>
 
   <div class="flt">
@@ -369,7 +369,7 @@ const title=s=>String(s||'').toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase(
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const R=D.rows, DET=D.det;
 const ST={1:['Sin asignar','--e1'],2:['Visita pendiente','--e2'],3:['No existe','--e3'],4:['Validado sin producto','--e4'],5:['Con producto','--e5']};
-const SKC={SKU06:'#E30613',SKU02:'#1D7FD8',SKU01:'#1F9A55',SKU03:'#D99A00',SKU04:'#A8741A',SKU05:'#A3195B'};
+const SKC={SKU06:'#06E381',SKU02:'#1D7FD8',SKU01:'#1F669A',SKU03:'#D99A00',SKU04:'#A8741A',SKU05:'#19A352'};
 const SKS={SKU06:'VET',SKU02:'3M',SKU01:'M',SKU03:'CAL',SKU04:'ZIN',SKU05:'HEP'};
 const PN={}; D.prods.forEach(p=>PN[p.sku_id]=p.producto);
 
@@ -424,7 +424,7 @@ function measures(){
 const arrow=`<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v9M3 7.5 7 11.5l4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 function renderFunnel(M){
   if(!M.A){$('#fun').innerHTML='<div class="empty">No hay PDV asignados con este filtro.</div>';return}
-  const st=[['Asignados','PDV del plan de campo',M.A,'var(--e1)'],['Puntos cubiertos','Visitados por el equipo',M.E,'#F0646C'],['Validados','El PDV existe y opera',M.V,'var(--e5)'],['Con producto Marca Demo','Al menos una línea Marca Demo en anaquel',M.Prod,'#A3000B']];
+  const st=[['Asignados','PDV del plan de campo',M.A,'var(--e1)'],['Puntos cubiertos','Visitados por el equipo',M.E,'#64F0B2'],['Validados','El PDV existe y opera',M.V,'var(--e5)'],['Con producto Marca Demo','Al menos una línea Marca Demo en anaquel',M.Prod,'#00A35A']];
   const cv=[null,['de avance sobre asignados',M.E,M.A],['de los puntos cubiertos existen',M.V,M.E],['de los validados tienen producto',M.Prod,M.V]];
   $('#fun').innerHTML=st.map((s,i)=>(i?`<div class="cv">${arrow}<span class="pill">${pc(cv[i][1],cv[i][2])}</span>${cv[i][0]}</div>`:'')+
     `<div class="stg"><div class="nm">${s[0]}<small>${s[1]}</small></div><div class="v num">${cnt(s[2])}</div><div class="trk"><i data-w="${Math.max(s[2]/M.A*100,s[2]?1:0)}" style="width:0;background:${s[3]}"></i></div></div>`).join('');
@@ -437,8 +437,8 @@ function renderRings(M){
   const K=[['% Avance de cobertura',M.E,M.A,'Puntos cubiertos / Asignados','var(--done)'],
     ['% Validados vs cubiertos',M.V,M.E,'Validados / Puntos cubiertos','var(--e5)'],
     ['% Validados s/ asignados',M.V,M.A,'Validados / Asignados','var(--e4)'],
-    ['% Validados con contacto',M.Ct,M.V,'Con contacto / Validados','#F0646C'],
-    ['% Presencia Marca Demo',M.Prod,M.Ev,'Con producto / Evaluados','#A3000B'],
+    ['% Validados con contacto',M.Ct,M.V,'Con contacto / Validados','#64F0B2'],
+    ['% Presencia Marca Demo',M.Prod,M.Ev,'Con producto / Evaluados','#00A35A'],
     ['% No existe',M.NoEx,M.E,'No existe / Puntos cubiertos','var(--e3)'],
     ['% Cobertura de mercado',M.Prod,M.A,'Con producto / Asignados','var(--e5)'],
     ['Oportunidades',vsp,M.V,'Validados sin producto','var(--e2)']];
